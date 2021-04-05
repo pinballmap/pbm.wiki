@@ -1,4 +1,4 @@
-Run last: Nov 18, 2020
+Last run: Nov 18, 2020
 
 `update locations set name=rtrim(name) where name ~ '\s+$';`
 
