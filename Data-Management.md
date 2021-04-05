@@ -1,1 +1,0 @@
-Various data management practices.
