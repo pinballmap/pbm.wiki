@@ -15,3 +15,5 @@ Last run: Nov 18, 2020
 `update locations set website=rtrim(website) where website ~ '\s+$';`
 
 `update locations set phone=rtrim(phone) where phone ~ '\s+$';`
+
+Previous Issue: https://github.com/scottwainstock/pbm/issues/654
