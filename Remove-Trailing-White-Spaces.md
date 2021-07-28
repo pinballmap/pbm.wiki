@@ -8,8 +8,6 @@ Last run: May 30, 2021
 
 `update locations set zip=rtrim(zip) where zip ~ '\s+$';`
 
-`update locations set zip=rtrim(zip) where zip ~ '\s+$';`
-
 `update locations set state=rtrim(state) where state ~ '\s+$';`
 
 `update locations set website=rtrim(website) where website ~ '\s+$';`
