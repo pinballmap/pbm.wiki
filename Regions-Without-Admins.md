@@ -11,13 +11,13 @@ As of 09/15/20, 21 of the 100 regions do not have an admin. Now that we have a g
 - kansascity
 - newjersey
 - redding
-- centralpa
 - asheville
 - richmond
 - charlotte
 - new-hampshire
 - rhode-island
-- chico
 - oklahoma
 - michigan-west
 - hawaii
+
+~~chico~~
