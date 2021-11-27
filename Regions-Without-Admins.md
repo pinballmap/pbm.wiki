@@ -1,4 +1,4 @@
-As of 09/15/20, 21 of the 100 regions do not have an admin. Now that we have a global webmap and an global app map, do we need these?
+As of 09/15/20, 21 of the 100 regions do not have an admin. Now that we have a global webmap and a global app map, do we need these?
 
 - spokane
 - jacksonville
