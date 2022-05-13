@@ -18,5 +18,6 @@ As of 11/26/21, the following regions do not have an admin. Now that we have a g
 - rhode-island
 - oklahoma
 - michigan-west
+- centralpa
 
 ~~chico~~
