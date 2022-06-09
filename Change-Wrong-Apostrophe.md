@@ -1,3 +1,3 @@
-In Rails Admin, find all `’` in location names, and manually update.
+`update locations set name = replace(name, '’', '''') where name ilike '%’%';`
 
 Previous Issue: https://github.com/scottwainstock/pbm/issues/813
