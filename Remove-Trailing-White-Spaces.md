@@ -13,3 +13,5 @@
 `update locations set phone=rtrim(phone) where phone ~ '\s+$';`
 
 Previous Issue: https://github.com/scottwainstock/pbm/issues/654
+
+also look for double white space `select name from locations where name like '%  %';`
