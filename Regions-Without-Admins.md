@@ -20,5 +20,6 @@ The following regions do not have an admin. Now that we have a global webmap and
 - michigan-west
 - centralpa
 - dfw
+- buffalo
 
 ~~chico~~
