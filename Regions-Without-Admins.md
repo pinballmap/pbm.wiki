@@ -19,5 +19,6 @@ The following regions do not have an admin. Now that we have a global webmap and
 - oklahoma
 - michigan-west
 - centralpa
+- dfw
 
 ~~chico~~
