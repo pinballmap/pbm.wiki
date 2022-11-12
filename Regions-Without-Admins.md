@@ -17,9 +17,9 @@ The following regions do not have an admin. Now that we have a global webmap and
 - new-hampshire
 - rhode-island
 - oklahoma
-- michigan-west
 - centralpa
 - dfw
 - buffalo
 
 ~~chico~~
+~~michigan-west~~
