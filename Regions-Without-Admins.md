@@ -10,7 +10,6 @@ The following regions do not have an admin. Now that we have a global webmap and
 - southflorida
 - kansascity
 - newjersey
-- redding
 - asheville
 - richmond
 - charlotte
@@ -23,3 +22,4 @@ The following regions do not have an admin. Now that we have a global webmap and
 
 ~~chico~~
 ~~michigan-west~~
+~~redding~~
