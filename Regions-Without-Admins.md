@@ -20,6 +20,8 @@ The following regions do not have an admin. Now that we have a global webmap and
 - dfw
 - buffalo
 
+Note to future self: before deleting a region, update the locations in that region to have "region_id=null"
+
 ~~chico~~
 ~~michigan-west~~
 ~~redding~~
