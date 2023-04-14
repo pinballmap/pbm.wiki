@@ -1,3 +1,5 @@
+Keeping this up for now, but this is hopefully not relevant anymore after https://github.com/pinballmap/pbm/commit/fa1e19fc77316d74aebdb1c6acd2fdeed320b797
+
 ```
 update locations set name=trim(name) where name ~ '\s+$';
 update locations set street=trim(street) where street ~ '\s+$';
