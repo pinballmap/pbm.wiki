@@ -14,7 +14,7 @@ Previous Issue: https://github.com/scottwainstock/pbm/issues/654
 
 also look for double white space `select name from locations where name like '%  %';`
 
-Remove trailing newline from machine_conditions:
+Remove trailing newline from machine_conditions (not actually needed anymore):
 ```
 update machine_conditions set comment=regexp_replace(comment, E'[\\n\\r]+$', '', 'g') where comment ~ E'[\\n\\r]+$';
 ```
