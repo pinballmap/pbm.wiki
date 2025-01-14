@@ -7,3 +7,7 @@
 **France** - no state/province
 
 **Belgium** - province is two letter abbreviation: https://www.busuu.com/en/italian/abbreviations
+
+**Sweden** - no state/province
+
+**Switzerland** - include Canton
