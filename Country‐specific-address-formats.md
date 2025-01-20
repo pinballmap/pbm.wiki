@@ -11,3 +11,5 @@
 **Sweden** - no state/province
 
 **Switzerland** - include Canton
+
+**Portugal** - no state/province
