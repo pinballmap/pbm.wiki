@@ -13,3 +13,5 @@
 **Switzerland** - include Canton
 
 **Portugal** - no state/province
+
+**Slovenia** - no state/province
