@@ -15,3 +15,5 @@
 **Portugal** - no state/province
 
 **Slovenia** - no state/province
+
+**Spain** - include province abbreviation
