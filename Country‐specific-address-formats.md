@@ -6,7 +6,7 @@
 
 **France** - no state/province
 
-**Belgium** - province is two letter abbreviation: https://www.busuu.com/en/italian/abbreviations
+**Italy** - province is two letter abbreviation: https://www.busuu.com/en/italian/abbreviations
 
 **Romania** - no state/province
 
