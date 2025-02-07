@@ -8,6 +8,8 @@
 
 **Belgium** - province is two letter abbreviation: https://www.busuu.com/en/italian/abbreviations
 
+**Romania** - no state/province
+
 **Sweden** - no state/province
 
 **Switzerland** - include Canton
