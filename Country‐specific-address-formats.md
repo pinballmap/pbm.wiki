@@ -10,6 +10,8 @@
 
 **Italy** - province is two letter abbreviation: https://www.busuu.com/en/italian/abbreviations
 
+**New Zealand** - no state/province
+
 **Romania** - no state/province
 
 **Sweden** - no state/province
