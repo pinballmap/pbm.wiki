@@ -1,6 +1,6 @@
 **Argentina** - Yes
 
-**Austria** - Yes
+**Austria** - No
 
 **Belgium** - no state/province; street number after route
 
