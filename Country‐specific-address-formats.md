@@ -10,6 +10,8 @@
 
 **Hong Kong** - No
 
+**Hungary** - No
+
 **Netherlands** - no state/province
 
 **France** - no state/province
