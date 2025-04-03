@@ -8,6 +8,8 @@
 
 **Finland** - no state/province
 
+**Hong Kong** - No
+
 **Netherlands** - no state/province
 
 **France** - no state/province
