@@ -8,6 +8,7 @@
 - Hong Kong
 - Hungary
 - Netherlands
+- Poland
 - Portugal
 - New Zealand
 - Romania
