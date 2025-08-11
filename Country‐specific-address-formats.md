@@ -2,6 +2,7 @@
 
 - Austria
 - Belgium - street number after route
+- Croatia (country code HR)
 - Germany - street number after route
 - Finland
 - France
