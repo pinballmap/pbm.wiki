@@ -25,3 +25,5 @@
 **Switzerland** - include Canton
 
 **Spain** - include province abbreviation
+
+**Thailand** - Yes
